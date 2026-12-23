@@ -1,0 +1,47 @@
+{
+  "title": "Sui & Suto Atelier — Made-to-Measure Panjabi, Blouse, Kurti & Bridal Tailoring in Dhaka",
+  "description": "A Dhanmondi tailoring studio since 2014. Choose a style, pick fabric or bring your own, save your measurements once and confirm your made-to-measure order on WhatsApp. Delivery across Bangladesh.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1791962831671-c869576205f0?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Sui & Suto Atelier — Measured once. Remembered forever.",
+    "description": "A Dhanmondi tailoring studio since 2014. Choose a style, pick fabric or bring your own, save your measurements once and confirm your made-to-measure order on WhatsApp. Delivery across Bangladesh.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Sui & Suto Atelier — Measured once. Remembered forever.",
+    "description": "A Dhanmondi tailoring studio since 2014. Choose a style, pick fabric or bring your own, save your measurements once and confirm your made-to-measure order on WhatsApp. Delivery across Bangladesh."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Sui & Suto Atelier",
+    "description": "Made-to-measure tailoring studio for panjabi, kurti, blouse, three-piece, shirts, trousers, saree fall and pico, and bridal wear.",
+    "telephone": "+8801712000001",
+    "email": "hello@suisuto-atelier.example",
+    "priceRange": "৳180–৳12,000",
+    "currenciesAccepted": "BDT",
+    "paymentAccepted": "bKash, Nagad, Cash",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House 27, Road 8, Dhanmondi",
+      "addressLocality": "Dhaka",
+      "postalCode": "1205",
+      "addressCountry": "BD"
+    },
+    "openingHours": "Sa-Th 10:00-20:00",
+    "areaServed": "Bangladesh",
+    "foundingDate": "2014"
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FAF6F0\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

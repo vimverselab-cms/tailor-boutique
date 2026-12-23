@@ -1,0 +1,136 @@
+---
+// Migrated from policy.html. Texts, links and images live in content/data/policy.json.
+import data from '../../content/data/policy.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/policy.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"policy"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='tb.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#12100F':'#FAF6F0');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <p {...cms.field('text2', 'text', { class: "eyebrow mt-6" })}>{cms.text('text2')}</p>
+      <h1 class="h-display mt-5"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <em {...cms.field('text4', 'text')}>{cms.text('text4')}</em>.</h1>
+      <p {...cms.field('text5', 'text', { class: "lede mt-5" })}>{cms.text('text5')}</p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="wrap">
+      <div class="policy-tabs" role="tablist" aria-label="Policy sections" data-policy-tabs>
+        <button type="button" role="tab" id="tab-privacy" aria-controls="privacy" aria-selected="true" {...cms.field('text6', 'text', { class: "tab-btn" })}>{cms.text('text6')}</button>
+        <button type="button" role="tab" id="tab-terms" aria-controls="terms" aria-selected="false" tabindex="-1" {...cms.field('text7', 'text', { class: "tab-btn" })}>{cms.text('text7')}</button>
+        <button type="button" role="tab" id="tab-measurement" aria-controls="measurement" aria-selected="false" tabindex="-1" {...cms.field('text8', 'text', { class: "tab-btn" })}>{cms.text('text8')}</button>
+        <button type="button" role="tab" id="tab-delivery" aria-controls="delivery" aria-selected="false" tabindex="-1" {...cms.field('text9', 'text', { class: "tab-btn" })}>{cms.text('text9')}</button>
+        <button type="button" role="tab" id="tab-refunds" aria-controls="refunds" aria-selected="false" tabindex="-1" {...cms.field('text10', 'text', { class: "tab-btn" })}>{cms.text('text10')}</button>
+        <button type="button" role="tab" id="tab-care" aria-controls="care" aria-selected="false" tabindex="-1" {...cms.field('text11', 'text', { class: "tab-btn" })}>{cms.text('text11')}</button>
+      </div>
+
+      <div class="prose policy-panel">
+        <section id="privacy" role="tabpanel" aria-labelledby="tab-privacy" tabindex="0">
+          <h2 {...cms.field('text12', 'text')}>{cms.text('text12')}</h2>
+          <p {...cms.field('text13', 'text')}>{cms.text('text13')}</p>
+          <h3 {...cms.field('text14', 'text')}>{cms.text('text14')}</h3>
+          <ul>
+            <li {...cms.field('text15', 'text')}>{cms.text('text15')}</li>
+            <li {...cms.field('text16', 'text')}>{cms.text('text16')}</li>
+            <li {...cms.field('text17', 'text')}>{cms.text('text17')}</li>
+            <li {...cms.field('text18', 'text')}>{cms.text('text18')}</li>
+          </ul>
+          <p {...cms.field('text19', 'text')}>{cms.text('text19')}</p>
+          <h3 {...cms.field('text20', 'text')}>{cms.text('text20')}</h3>
+          <p {...cms.field('text21', 'text')}>{cms.text('text21')}</p>
+          <h3 {...cms.field('text22', 'text')}>{cms.text('text22')}</h3>
+          <p {...cms.field('text23', 'text')}>{cms.text('text23')}</p>
+        </section>
+
+        <section id="terms" role="tabpanel" aria-labelledby="tab-terms" tabindex="0">
+          <h2 {...cms.field('text24', 'text')}>{cms.text('text24')}</h2>
+          <ul>
+            <li {...cms.field('text25', 'text')}>{cms.text('text25')}</li>
+            <li {...cms.field('text26', 'text')}>{cms.text('text26')}</li>
+            <li><span {...cms.field('text27', 'text')}>{cms.text('text27')}</span> <span data-cfg="payments.advancePercent">50</span><span {...cms.field('text28', 'text')}>{cms.text('text28')}</span></li>
+            <li><span {...cms.field('text29', 'text')}>{cms.text('text29')}</span> <span data-cfg="charges.rushPercent">30</span><span {...cms.field('text30', 'text')}>{cms.text('text30')}</span></li>
+            <li {...cms.field('text31', 'text')}>{cms.text('text31')}</li>
+            <li {...cms.field('text32', 'text')}>{cms.text('text32')}</li>
+          </ul>
+        </section>
+
+        <section id="measurement" role="tabpanel" aria-labelledby="tab-measurement" tabindex="0">
+          <h2 {...cms.field('text33', 'text')}>{cms.text('text33')}</h2>
+          <p {...cms.field('text34', 'text')}>{cms.text('text34')}</p>
+          <h3 {...cms.field('text35', 'text')}>{cms.text('text35')}</h3>
+          <ul>
+            <li><strong {...cms.field('text36', 'text')}>{cms.text('text36')}</strong> <span {...cms.field('text37', 'text')}>{cms.text('text37')}</span></li>
+            <li><strong {...cms.field('text38', 'text')}>{cms.text('text38')}</strong> <span {...cms.field('text39', 'text')}>{cms.text('text39')}</span></li>
+            <li><strong {...cms.field('text40', 'text')}>{cms.text('text40')}</strong> <span {...cms.field('text41', 'text')}>{cms.text('text41')}</span></li>
+          </ul>
+          <h3 {...cms.field('text42', 'text')}>{cms.text('text42')}</h3>
+          <p {...cms.field('text43', 'text')}>{cms.text('text43')}</p>
+          <h3 {...cms.field('text44', 'text')}>{cms.text('text44')}</h3>
+          <p {...cms.field('text45', 'text')}>{cms.text('text45')}</p>
+        </section>
+
+        <section id="delivery" role="tabpanel" aria-labelledby="tab-delivery" tabindex="0">
+          <h2 {...cms.field('text46', 'text')}>{cms.text('text46')}</h2>
+          <ul>
+            <li><span {...cms.field('text47', 'text')}>{cms.text('text47')}</span> <span data-cfg="timelines.standardDays">7</span> <span {...cms.field('text48', 'text')}>{cms.text('text48')}</span> <span data-cfg="timelines.rushDays">3</span> <span {...cms.field('text49', 'text')}>{cms.text('text49')}</span> <span data-cfg="timelines.bridalDays">21</span> <span {...cms.field('text50', 'text')}>{cms.text('text50')}</span></li>
+            <li {...cms.field('text51', 'text')}>{cms.text('text51')}</li>
+            <li><span {...cms.field('text52', 'text')}>{cms.text('text52')}</span> <span data-money="charges.deliveryInsideDhaka">৳80</span> <span {...cms.field('text53', 'text')}>{cms.text('text53')}</span> <span data-money="charges.deliveryOutside">৳160</span> <span {...cms.field('text54', 'text')}>{cms.text('text54')}</span></li>
+            <li {...cms.field('text55', 'text')}>{cms.text('text55')}</li>
+            <li {...cms.field('text56', 'text')}>{cms.text('text56')}</li>
+          </ul>
+        </section>
+
+        <section id="refunds" role="tabpanel" aria-labelledby="tab-refunds" tabindex="0">
+          <h2 {...cms.field('text57', 'text')}>{cms.text('text57')}</h2>
+          <ul>
+            <li><strong {...cms.field('text58', 'text')}>{cms.text('text58')}</strong> <span {...cms.field('text59', 'text')}>{cms.text('text59')}</span></li>
+            <li><strong {...cms.field('text60', 'text')}>{cms.text('text60')}</strong> <span {...cms.field('text61', 'text')}>{cms.text('text61')}</span></li>
+            <li><strong {...cms.field('text62', 'text')}>{cms.text('text62')}</strong> <span {...cms.field('text63', 'text')}>{cms.text('text63')}</span></li>
+            <li {...cms.field('text64', 'text')}>{cms.text('text64')}</li>
+            <li {...cms.field('text65', 'text')}>{cms.text('text65')}</li>
+          </ul>
+        </section>
+
+        <section id="care" role="tabpanel" aria-labelledby="tab-care" tabindex="0">
+          <h2 {...cms.field('text66', 'text')}>{cms.text('text66')}</h2>
+          <h3 {...cms.field('text67', 'text')}>{cms.text('text67')}</h3>
+          <p {...cms.field('text68', 'text')}>{cms.text('text68')}</p>
+          <h3 {...cms.field('text69', 'text')}>{cms.text('text69')}</h3>
+          <p {...cms.field('text70', 'text')}>{cms.text('text70')}</p>
+          <h3 {...cms.field('text71', 'text')}>{cms.text('text71')}</h3>
+          <p {...cms.field('text72', 'text')}>{cms.text('text72')}</p>
+          <h3 {...cms.field('text73', 'text')}>{cms.text('text73')}</h3>
+          <p {...cms.field('text74', 'text')}>{cms.text('text74')}</p>
+          <h3 {...cms.field('text75', 'text')}>{cms.text('text75')}</h3>
+          <p {...cms.field('text76', 'text')}>{cms.text('text76')}</p>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/measure.js"></script>
+<script is:inline src="/assets/js/policy.js"></script>
+
+</BaseLayout>

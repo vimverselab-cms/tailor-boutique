@@ -1,0 +1,44 @@
+{
+  "title": "Made-to-Measure Style — Fabric, Options & Stitching Price | Sui & Suto Atelier",
+  "description": "Pick a fabric or bring your own, choose collar, cuff, lining and embroidery, and see a live stitching estimate before you send your measurements.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1791962831671-c869576205f0?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Made-to-Measure Style — Fabric, Options & Stitching Price | Sui & Suto Atelier",
+    "description": "Pick a fabric or bring your own, choose collar, cuff, lining and embroidery, and see a live stitching estimate before you send your measurements.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Made-to-Measure Style — Fabric, Options & Stitching Price | Sui & Suto Atelier",
+    "description": "Pick a fabric or bring your own, choose collar, cuff, lining and embroidery, and see a live stitching estimate before you send your measurements."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Made-to-measure tailoring",
+    "brand": {
+      "@type": "Brand",
+      "name": "Sui & Suto Atelier"
+    },
+    "description": "Made-to-measure stitching from your own measurements, with our fabric or yours.",
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "BDT",
+      "lowPrice": "180",
+      "highPrice": "12000",
+      "offerCount": "16",
+      "availability": "https://schema.org/InStock"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FAF6F0\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

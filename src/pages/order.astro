@@ -1,0 +1,148 @@
+---
+// Migrated from order.html. Texts, links and images live in content/data/order.json.
+import data from '../../content/data/order.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/order.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"order"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='tb.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#12100F':'#FAF6F0');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero !pb-8">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="flex flex-wrap items-end justify-between gap-6 mt-6">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "eyebrow" })}>{cms.text('text2')}</p>
+          <h1 class="h-display mt-5"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <em {...cms.field('text4', 'text')}>{cms.text('text4')}</em>.</h1>
+        </div>
+        <p {...cms.field('text5', 'text', { class: "lede max-w-[46ch]" })}>{cms.text('text5')}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight !pt-8">
+    <div class="wrap order-layout">
+      <div class="min-w-0" data-order-main>
+        <div class="panel mb-6" data-piece-panel></div>
+
+        <ol class="stepper" aria-label="Order steps" data-stepper></ol>
+
+        <div class="error-box mb-5" role="alert" tabindex="-1" data-order-errors hidden></div>
+
+        <form novalidate data-order-form autocomplete="on">
+          
+          <section class="step-panel" data-step="measurements" id="measurements" aria-labelledby="st1-title">
+            <h2 id="st1-title" {...cms.field('text6', 'text')}>{cms.text('text6')}</h2>
+            <p {...cms.field('text7', 'text', { class: "text-soft" })}>{cms.text('text7')}</p>
+            <div class="choice-grid my-5" data-meas-source></div>
+            <div data-order-editor></div>
+            <div class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_220px] mt-2" data-order-diagram-wrap>
+              <p class="note-box m-0"><i data-lucide="info" class="h-5 w-5" aria-hidden="true"></i><span {...cms.field('text8', 'text')}>{cms.text('text8')}</span></p>
+              <div class="diagram-card !p-3 hidden lg:block" data-order-diagram></div>
+            </div>
+            <div class="step-nav">
+              <a {...cms.field('link2', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+              <button type="button" class="btn btn-primary" data-next="delivery"><span {...cms.field('text9', 'text')}>{cms.text('text9')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></button>
+            </div>
+          </section>
+
+          
+          <section class="step-panel" data-step="delivery" id="delivery" aria-labelledby="st2-title" hidden>
+            <h2 id="st2-title" {...cms.field('text10', 'text')}>{cms.text('text10')}</h2>
+            <p {...cms.field('text11', 'text', { class: "text-soft" })}>{cms.text('text11')}</p>
+            <fieldset class="choice-grid my-5">
+              <legend {...cms.field('text12', 'text', { class: "sr-only" })}>{cms.text('text12')}</legend>
+              <label class="choice"><input type="radio" name="pickup" value="no" data-d="pickup" /><span><b {...cms.field('text13', 'text')}>{cms.text('text13')}</b><small data-deliv-fees>Courier fee depends on your district</small></span></label>
+              <label class="choice"><input type="radio" name="pickup" value="yes" data-d="pickup" /><span><b {...cms.field('text14', 'text')}>{cms.text('text14')}</b><small data-pickup-note>Free · Dhanmondi</small></span></label>
+            </fieldset>
+            <div class="form-grid">
+              <div class="field"><label for="d-name" {...cms.field('text15', 'text', { class: "field-label" })}>{cms.text('text15')}</label><input id="d-name" class="input" type="text" autocomplete="name" maxlength="80" data-d="name" aria-describedby="e-name" /><p class="field-error" id="e-name" data-e="name" hidden></p></div>
+              <div class="field"><label for="d-phone" {...cms.field('text16', 'text', { class: "field-label" })}>{cms.text('text16')}</label><input id="d-phone" class="input" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="01XXXXXXXXX" data-d="phone" aria-describedby="h-phone e-phone" /><p id="h-phone" {...cms.field('text17', 'text', { class: "field-help" })}>{cms.text('text17')}</p><p class="field-error" id="e-phone" data-e="phone" hidden></p></div>
+              <div class="field" data-home-only><label for="d-district" {...cms.field('text18', 'text', { class: "field-label" })}>{cms.text('text18')}</label><select id="d-district" class="input" data-d="district" aria-describedby="e-district"></select><p class="field-error" id="e-district" data-e="district" hidden></p></div>
+              <div class="field" data-home-only><label for="d-area" {...cms.field('text19', 'text', { class: "field-label" })}>{cms.text('text19')}</label><input id="d-area" class="input" type="text" autocomplete="address-level3" maxlength="60" placeholder="Dhanmondi, Mirpur 10, Agrabad…" data-d="area" aria-describedby="e-area" /><p class="field-error" id="e-area" data-e="area" hidden></p></div>
+              <div class="field span-2" data-home-only><label for="d-address" {...cms.field('text20', 'text', { class: "field-label" })}>{cms.text('text20')}</label><textarea id="d-address" class="input" rows="2" autocomplete="street-address" maxlength="160" placeholder="House, road, block or village" data-d="address" aria-describedby="e-address"></textarea><p class="field-error" id="e-address" data-e="address" hidden></p></div>
+              <div class="field" data-home-only><label class="field-label" for="d-landmark"><span {...cms.field('text21', 'text')}>{cms.text('text21')}</span> <span {...cms.field('text22', 'text', { class: "opt" })}>{cms.text('text22')}</span></label><input id="d-landmark" class="input" type="text" maxlength="80" placeholder="Near the mosque, opposite the school…" data-d="landmark" /></div>
+              <div class="field"><label class="field-label" for="d-window"><span {...cms.field('text23', 'text')}>{cms.text('text23')}</span> <span {...cms.field('text24', 'text', { class: "opt" })}>{cms.text('text24')}</span></label><select id="d-window" class="input" data-d="window"></select></div>
+            </div>
+            <div class="step-nav">
+              <button type="button" class="btn btn-ghost" data-prev="measurements"><i data-lucide="arrow-left" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text25', 'text')}>{cms.text('text25')}</span></button>
+              <button type="button" class="btn btn-primary" data-next="payment"><span {...cms.field('text26', 'text')}>{cms.text('text26')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></button>
+            </div>
+          </section>
+
+          
+          <section class="step-panel" data-step="payment" id="payment" aria-labelledby="st3-title" hidden>
+            <h2 id="st3-title" {...cms.field('text27', 'text')}>{cms.text('text27')}</h2>
+            <p class="text-soft" data-advance-line>An advance is paid after the studio confirms your order on WhatsApp.</p>
+            <fieldset class="choice-grid my-5">
+              <legend {...cms.field('text28', 'text', { class: "sr-only" })}>{cms.text('text28')}</legend>
+              <label class="choice"><input type="radio" name="pay" value="bkash" data-p="method" /><span><b {...cms.field('text29', 'text')}>{cms.text('text29')}</b><small data-pay-num="bkash">Send money</small></span></label>
+              <label class="choice"><input type="radio" name="pay" value="nagad" data-p="method" /><span><b {...cms.field('text30', 'text')}>{cms.text('text30')}</b><small data-pay-num="nagad">Send money</small></span></label>
+              <label class="choice"><input type="radio" name="pay" value="studio" data-p="method" /><span><b {...cms.field('text31', 'text')}>{cms.text('text31')}</b><small {...cms.field('text32', 'text')}>{cms.text('text32')}</small></span></label>
+            </fieldset>
+            <div class="form-grid">
+              <div class="field" data-trx-wrap><label class="field-label" for="p-trx"><span {...cms.field('text33', 'text')}>{cms.text('text33')}</span> <span {...cms.field('text34', 'text', { class: "opt" })}>{cms.text('text34')}</span></label><input id="p-trx" class="input" type="text" maxlength="20" autocomplete="off" spellcheck="false" placeholder="e.g. 9JH3K2L8PQ" data-p="trxId" aria-describedby="h-trx e-trx" /><p id="h-trx" {...cms.field('text35', 'text', { class: "field-help" })}>{cms.text('text35')}</p><p class="field-error" id="e-trx" data-e="trxId" hidden></p></div>
+              <div class="field span-2"><label class="field-label" for="p-notes"><span {...cms.field('text36', 'text')}>{cms.text('text36')}</span> <span {...cms.field('text37', 'text', { class: "opt" })}>{cms.text('text37')}</span></label><textarea id="p-notes" class="input" rows="3" maxlength="600" placeholder="Occasion, the date you need it, button style, anything we should know" data-p="notes"></textarea></div>
+            </div>
+            <p class="note-box mt-5"><i data-lucide="image" class="h-5 w-5" aria-hidden="true"></i><span {...cms.field('text38', 'text')}>{cms.text('text38')}</span></p>
+            <div class="mt-5 grid gap-1">
+              <label class="check"><input type="checkbox" id="p-ack" data-p="ack" aria-describedby="e-ack" /><span {...cms.field('text39', 'text')}>{cms.text('text39')}</span></label>
+              <p class="field-error" id="e-ack" data-e="ack" hidden></p>
+              <label class="check"><input type="checkbox" data-p="noKeep" /><span><span {...cms.field('text40', 'text')}>{cms.text('text40')}</span> <small {...cms.field('text41', 'text', { class: "text-muted" })}>{cms.text('text41')}</small></span></label>
+            </div>
+            <div class="step-nav">
+              <button type="button" class="btn btn-ghost" data-prev="delivery"><i data-lucide="arrow-left" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text42', 'text')}>{cms.text('text42')}</span></button>
+              <button type="button" class="btn btn-primary" data-next="review"><span {...cms.field('text43', 'text')}>{cms.text('text43')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></button>
+            </div>
+          </section>
+
+          
+          <section class="step-panel" data-step="review" id="review" aria-labelledby="st4-title" hidden>
+            <h2 id="st4-title" {...cms.field('text44', 'text')}>{cms.text('text44')}</h2>
+            <p {...cms.field('text45', 'text', { class: "text-soft" })}>{cms.text('text45')}</p>
+            <div class="review-sheet mt-5" data-review></div>
+            <div class="step-nav">
+              <button type="button" class="btn btn-ghost" data-prev="payment"><i data-lucide="arrow-left" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text46', 'text')}>{cms.text('text46')}</span></button>
+              <button type="submit" class="btn btn-wa btn-lg" data-send disabled><i data-lucide="message-circle" class="h-5 w-5" aria-hidden="true"></i><span {...cms.field('text47', 'text')}>{cms.text('text47')}</span></button>
+            </div>
+            <p class="send-note"><span {...cms.field('text48', 'text')}>{cms.text('text48')}</span> <a {...cms.field('link3', 'link', { class: "text-link" })}><span data-cms-text>{cms.text('link3.text')}</span></a> <span {...cms.field('text49', 'text')}>{cms.text('text49')}</span> <a {...cms.field('link4', 'link', { class: "text-link" })}><span data-cms-text>{cms.text('link4.text')}</span></a> <span {...cms.field('text50', 'text')}>{cms.text('text50')}</span></p>
+          </section>
+        </form>
+
+        <section class="panel success-card" data-success hidden aria-live="polite"></section>
+
+        <div class="panel mt-8" data-history-wrap hidden>
+          <p {...cms.field('text51', 'text', { class: "eyebrow eyebrow-plain" })}>{cms.text('text51')}</p>
+          <ul class="history mt-4" data-history></ul>
+        </div>
+      </div>
+
+      <aside class="order-rail" aria-label="Order summary" data-order-rail></aside>
+    </div>
+  </section>
+
+  <div class="print-order-sheet" data-print-order></div>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/measure.js"></script>
+<script is:inline src="/assets/js/order.js"></script>
+
+</BaseLayout>

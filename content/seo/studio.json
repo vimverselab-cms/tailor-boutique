@@ -1,0 +1,42 @@
+{
+  "title": "Our Studio — Tailors, Process & Visiting Hours in Dhanmondi | Sui & Suto Atelier",
+  "description": "Meet the five tailors at our Dhanmondi atelier, see how a piece goes from consultation to delivery, our quality checks, apprenticeships, map and opening hours.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1791962831671-c869576205f0?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Our Studio — Tailors, Process & Visiting Hours in Dhanmondi | Sui & Suto Atelier",
+    "description": "Meet the five tailors at our Dhanmondi atelier, see how a piece goes from consultation to delivery, our quality checks, apprenticeships, map and opening hours.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Our Studio — Tailors, Process & Visiting Hours in Dhanmondi | Sui & Suto Atelier",
+    "description": "Meet the five tailors at our Dhanmondi atelier, see how a piece goes from consultation to delivery, our quality checks, apprenticeships, map and opening hours."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Sui & Suto Atelier",
+    "mainEntity": {
+      "@type": "ClothingStore",
+      "name": "Sui & Suto Atelier",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "House 27, Road 8, Dhanmondi",
+        "addressLocality": "Dhaka",
+        "addressCountry": "BD"
+      },
+      "openingHours": "Sa-Th 10:00-20:00"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FAF6F0\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

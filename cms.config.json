@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Sui & Suto Atelier",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

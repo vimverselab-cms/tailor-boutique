@@ -1,0 +1,64 @@
+---
+// Migrated from styles.html. Texts, links and images live in content/data/styles.json.
+import data from '../../content/data/styles.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/styles.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"styles"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='tb.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#12100F':'#FAF6F0');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="section-head !mb-0 mt-6">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "eyebrow" })}>{cms.text('text2')}</p>
+          <h1 class="h-display mt-5"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <em {...cms.field('text4', 'text')}>{cms.text('text4')}</em>.</h1>
+        </div>
+        <p {...cms.field('text5', 'text', { class: "lede" })}>{cms.text('text5')}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="wrap">
+      <div data-catalogue data-page-size="9"></div>
+    </div>
+  </section>
+
+  <section class="section-tight !pt-0">
+    <div class="wrap">
+      <div class="help-block">
+        <span class="swatch-stack" aria-hidden="true"><span class="swatch swatch-katan" data-hex="#7A2333"></span><span class="swatch swatch-jamdani" data-hex="#F7F3EA"></span><span class="swatch swatch-linen" data-hex="#1F2A4A"></span></span>
+        <div>
+          <h2 {...cms.field('text6', 'text', { class: "h-card" })}>{cms.text('text6')}</h2>
+          <p {...cms.field('text7', 'text')}>{cms.text('text7')}</p>
+        </div>
+        <a data-wa="Assalamu alaikum, I have a design in mind. I will send a reference photo." {...cms.field('link2', 'link', { class: "btn btn-primary" })}><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link2.text')}</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/measure.js"></script>
+<script is:inline src="/assets/js/styles.js"></script>
+
+</BaseLayout>

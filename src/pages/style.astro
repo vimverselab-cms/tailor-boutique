@@ -1,0 +1,67 @@
+---
+// Migrated from style.html. Texts, links and images live in content/data/style.json.
+import data from '../../content/data/style.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/style.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"style"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='tb.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#12100F':'#FAF6F0');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <div class="wrap pt-6">
+    <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" data-crumb>Style</span></nav>
+  </div>
+
+  <div class="wrap" data-style-root>
+    <div class="empty-state mt-8" role="status"><p class="text-muted">Loading style…</p></div>
+  </div>
+
+  <section class="section-tight" data-related-wrap hidden>
+    <div class="wrap">
+      <div class="stitch-divider mb-10" aria-hidden="true"><span class="stitch-line stitch-draw"></span><i data-lucide="scissors" class="needle h-5 w-5"></i><span class="stitch-line stitch-draw"></span></div>
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+        <div>
+          <p {...cms.field('text1', 'text', { class: "eyebrow" })}>{cms.text('text1')}</p>
+          <h2 class="h-section mt-4"><span {...cms.field('text2', 'text')}>{cms.text('text2')}</span> <em {...cms.field('text3', 'text')}>{cms.text('text3')}</em>.</h2>
+        </div>
+        <a {...cms.field('link3', 'link', { class: "link-stitch" })}><span data-cms-text>{cms.text('link3.text')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+      </div>
+      <div class="style-grid" data-related></div>
+    </div>
+  </section>
+</main>
+
+<div class="overlay viewer" id="viewer" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Full-screen photo viewer">
+  <button type="button" class="icon-btn viewer-close" data-close="viewer" aria-label="Close viewer"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+  <button type="button" class="icon-btn viewer-nav viewer-prev" data-viewer-step="-1" aria-label="Previous photo"><i data-lucide="chevron-left" class="h-5 w-5" aria-hidden="true"></i></button>
+  <img data-viewer-img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image1', 'image')} />
+  <button type="button" class="icon-btn viewer-nav viewer-next" data-viewer-step="1" aria-label="Next photo"><i data-lucide="chevron-right" class="h-5 w-5" aria-hidden="true"></i></button>
+  <p class="viewer-count" data-viewer-count>1 / 1</p>
+</div>
+
+<div class="sticky-bar" data-sticky hidden>
+  <p class="sb-price m-0"><span data-sticky-price>৳0</span><small {...cms.field('text4', 'text')}>{cms.text('text4')}</small></p>
+  <button type="button" class="btn btn-primary btn-sm" data-continue><span {...cms.field('text5', 'text')}>{cms.text('text5')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></button>
+</div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/measure.js"></script>
+<script is:inline src="/assets/js/style.js"></script>
+
+</BaseLayout>

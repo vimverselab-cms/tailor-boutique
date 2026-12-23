@@ -1,0 +1,57 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Measurement guide",
+  "text2": "Measured once · remembered",
+  "text3": "Take your measurements",
+  "text4": "at home",
+  "text5": "You need a soft tape, a mirror and ten minutes — a second pair of hands helps. Follow the diagram, save your profile in this browser, and reuse it for every order. We always double-check unusual numbers before cutting.",
+  "link2": {
+    "text": "Open my profile",
+    "href": "#profile",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "How to measure",
+    "href": "#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "The guide",
+  "text7": "Where each number",
+  "text8": "comes from",
+  "text9": "Typical ranges switch between inches and centimetres.",
+  "text10": "Six tips from the cutting table",
+  "text11": "Profile editor",
+  "text12": "My",
+  "text13": "measurements",
+  "text14": "Profiles are saved only in this browser on this device — never on our server. Keep one for yourself and one for each family member.",
+  "text15": "New profile",
+  "text16": "Profile name",
+  "text17": "Save profile",
+  "text18": "Use in my order",
+  "text19": "Print measurement sheet",
+  "text20": "Copy as text",
+  "text21": "Clear",
+  "text22": "“Copy as text” gives you a neat list to paste into WhatsApp. Printing makes a one-page sheet in light colours.",
+  "text23": "Outside Dhaka?",
+  "text24": "Courier us a garment that fits you well and we will measure it at the studio, or send your saved sheet on WhatsApp and we call to check anything unusual.",
+  "link4": {
+    "text": "Ask for help",
+    "href": "/studio#visit",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text25": "Clear this profile?",
+  "text26": "Keep it",
+  "text27": "Yes, clear it"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Measurement Guide & My Measurements — How to Measure for Tailoring | Sui & Suto Atelier",
+  "description": "Step-by-step guide with a body diagram for chest, shoulder, sleeve, length, waist, hip, inseam and more. Save measurement profiles in your browser, print a sheet or copy it for WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1791962831671-c869576205f0?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Measurement Guide & My Measurements — How to Measure for Tailoring | Sui & Suto Atelier",
+    "description": "Step-by-step guide with a body diagram for chest, shoulder, sleeve, length, waist, hip, inseam and more. Save measurement profiles in your browser, print a sheet or copy it for WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Measurement Guide & My Measurements — How to Measure for Tailoring | Sui & Suto Atelier",
+    "description": "Step-by-step guide with a body diagram for chest, shoulder, sleeve, length, waist, hip, inseam and more. Save measurement profiles in your browser, print a sheet or copy it for WhatsApp."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to take your measurements for made-to-measure clothes",
+    "tool": [
+      {
+        "@type": "HowToTool",
+        "name": "Soft measuring tape"
+      }
+    ],
+    "step": [
+      {
+        "@type": "HowToStep",
+        "text": "Measure over light clothing and keep the tape level."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Take chest, waist and hip around the fullest or narrowest part."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Take shoulder, sleeve and length with someone to help."
+      }
+    ]
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FAF6F0\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

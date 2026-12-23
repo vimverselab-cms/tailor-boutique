@@ -1,0 +1,27 @@
+{
+  "title": "Privacy, Terms, Fit & Alterations, Delivery and Refund Policy | Sui & Suto Atelier",
+  "description": "How we handle your measurements, how orders, advances and fittings work, the free first alteration, delivery timelines and fees, cancellations, refunds and fabric care.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1791962831671-c869576205f0?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, Terms, Fit & Alterations, Delivery and Refund Policy | Sui & Suto Atelier",
+    "description": "How we handle your measurements, how orders, advances and fittings work, the free first alteration, delivery timelines and fees, cancellations, refunds and fabric care.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Privacy, Terms, Fit & Alterations, Delivery and Refund Policy | Sui & Suto Atelier",
+    "description": "How we handle your measurements, how orders, advances and fittings work, the free first alteration, delivery timelines and fees, cancellations, refunds and fabric care."
+  },
+  "schema": null,
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FAF6F0\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

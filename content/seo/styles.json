@@ -1,0 +1,35 @@
+{
+  "title": "Style Catalogue — Panjabi, Kurti, Blouse, Three-piece, Shirts & Bridal | Sui & Suto Atelier",
+  "description": "Browse 16 made-to-measure styles with stitching prices from ৳180. Filter by category, occasion, silhouette, sleeve and price, then choose your fabric and measurements.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1791962831671-c869576205f0?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Style Catalogue — Panjabi, Kurti, Blouse, Three-piece, Shirts & Bridal | Sui & Suto Atelier",
+    "description": "Browse 16 made-to-measure styles with stitching prices from ৳180. Filter by category, occasion, silhouette, sleeve and price, then choose your fabric and measurements.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Style Catalogue — Panjabi, Kurti, Blouse, Three-piece, Shirts & Bridal | Sui & Suto Atelier",
+    "description": "Browse 16 made-to-measure styles with stitching prices from ৳180. Filter by category, occasion, silhouette, sleeve and price, then choose your fabric and measurements."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Style catalogue",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Sui & Suto Atelier"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FAF6F0\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

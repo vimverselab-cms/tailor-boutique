@@ -1,0 +1,127 @@
+---
+// Migrated from measure.html. Texts, links and images live in content/data/measure.json.
+import data from '../../content/data/measure.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/measure.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"measure"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='tb.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#12100F':'#FAF6F0');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero no-print">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="section-head !mb-0 mt-6">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "eyebrow" })}>{cms.text('text2')}</p>
+          <h1 class="h-display mt-5"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <em {...cms.field('text4', 'text')}>{cms.text('text4')}</em>.</h1>
+        </div>
+        <div>
+          <p {...cms.field('text5', 'text', { class: "lede" })}>{cms.text('text5')}</p>
+          <div class="hero-ctas !mt-6"><a {...cms.field('link2', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link2.text')}</span></a><a {...cms.field('link3', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link3.text')}</span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight no-print" id="guide" aria-labelledby="guide-title">
+    <div class="wrap measure-layout">
+      <div class="measure-aside">
+        <div class="diagram-card" data-guide-diagram></div>
+        <p class="field-help mt-3 text-center" data-guide-caption>Select a measurement to see where it is taken.</p>
+      </div>
+      <div class="min-w-0">
+        <p {...cms.field('text6', 'text', { class: "eyebrow" })}>{cms.text('text6')}</p>
+        <h2 class="h-section mt-4" id="guide-title"><span {...cms.field('text7', 'text')}>{cms.text('text7')}</span> <em {...cms.field('text8', 'text')}>{cms.text('text8')}</em>.</h2>
+        <div class="flex flex-wrap items-center gap-3 mt-6 mb-6">
+          <div class="seg" role="radiogroup" aria-label="Units for reference ranges" data-guide-units></div>
+          <p {...cms.field('text9', 'text', { class: "text-sm text-muted m-0" })}>{cms.text('text9')}</p>
+        </div>
+        <div class="guide-list" data-guide-list></div>
+        <h3 {...cms.field('text10', 'text', { class: "h-card mt-12 mb-5" })}>{cms.text('text10')}</h3>
+        <div class="tips-grid" data-tips></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight section-alt" id="profile" aria-labelledby="profile-title">
+    <div class="wrap grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px] lg:items-start">
+      <div class="min-w-0">
+        <p {...cms.field('text11', 'text', { class: "eyebrow" })}>{cms.text('text11')}</p>
+        <h2 class="h-section mt-4" id="profile-title"><span {...cms.field('text12', 'text')}>{cms.text('text12')}</span> <em {...cms.field('text13', 'text')}>{cms.text('text13')}</em>.</h2>
+        <p {...cms.field('text14', 'text', { class: "lede mt-4" })}>{cms.text('text14')}</p>
+
+        <div class="panel mt-8">
+          <div class="profile-bar">
+            <div class="profile-pills" role="group" aria-label="Saved profiles" data-profile-pills></div>
+            <button type="button" class="btn btn-ghost btn-sm" data-new-profile><i data-lucide="plus" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text15', 'text')}>{cms.text('text15')}</span></button>
+          </div>
+          <p class="saved-line" data-saved-line></p>
+          <div class="field mt-5 max-w-sm">
+            <label for="pf-label" {...cms.field('text16', 'text', { class: "field-label" })}>{cms.text('text16')}</label>
+            <input id="pf-label" class="input" type="text" maxlength="40" autocomplete="off" placeholder="Me, Abbu, Ammu…" data-profile-label />
+          </div>
+        </div>
+
+        <div class="error-box mt-5" role="alert" tabindex="-1" data-meas-errors hidden></div>
+
+        <div class="panel" data-editor></div>
+
+        <div class="panel">
+          <div class="actions-row">
+            <button type="button" class="btn btn-primary" data-save-profile><i data-lucide="save" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text17', 'text')}>{cms.text('text17')}</span></button>
+            <button type="button" class="btn btn-ink" data-use-profile><span {...cms.field('text18', 'text')}>{cms.text('text18')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></button>
+            <button type="button" class="btn btn-ghost" data-print-profile><i data-lucide="printer" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span></button>
+            <button type="button" class="btn btn-ghost" data-copy-profile><i data-lucide="copy" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text20', 'text')}>{cms.text('text20')}</span></button>
+            <button type="button" class="btn btn-danger" data-clear-profile><i data-lucide="trash-2" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text21', 'text')}>{cms.text('text21')}</span></button>
+          </div>
+          <p {...cms.field('text22', 'text', { class: "field-help mt-3" })}>{cms.text('text22')}</p>
+        </div>
+      </div>
+      <aside class="grid gap-5 lg:sticky lg:top-[88px]" aria-label="Your order">
+        <div data-mini-rail></div>
+        <div class="panel">
+          <p {...cms.field('text23', 'text', { class: "eyebrow eyebrow-plain" })}>{cms.text('text23')}</p>
+          <p {...cms.field('text24', 'text', { class: "text-sm text-soft mt-3" })}>{cms.text('text24')}</p>
+          <a data-wa="Assalamu alaikum, I live outside Dhaka and would like help with my measurements." {...cms.field('link4', 'link', { class: "link-stitch" })}><span data-cms-text>{cms.text('link4.text')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="print-sheet" data-print-sheet></div>
+</main>
+
+<div class="overlay" id="clear-modal" hidden aria-hidden="true" role="alertdialog" aria-modal="true" aria-labelledby="clear-title" aria-describedby="clear-desc">
+  <div class="scrim" data-close="clear-modal"></div>
+  <div class="modal-box">
+    <h2 id="clear-title" {...cms.field('text25', 'text', { class: "h-card" })}>{cms.text('text25')}</h2>
+    <p class="text-soft mt-2" id="clear-desc" data-clear-desc>This removes the profile from this browser. It cannot be undone.</p>
+    <div class="actions-row mt-6 justify-end">
+      <button type="button" data-close="clear-modal" data-autofocus {...cms.field('text26', 'text', { class: "btn btn-ghost" })}>{cms.text('text26')}</button>
+      <button type="button" data-confirm-clear {...cms.field('text27', 'text', { class: "btn btn-danger" })}>{cms.text('text27')}</button>
+    </div>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/measure.js"></script>
+<script is:inline src="/assets/js/measure-page.js"></script>
+
+</BaseLayout>

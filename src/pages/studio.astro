@@ -1,0 +1,148 @@
+---
+// Migrated from studio.html. Texts, links and images live in content/data/studio.json.
+import data from '../../content/data/studio.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/studio.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"studio"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='tb.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#12100F':'#FAF6F0');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="story-grid mt-8">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "eyebrow" })}>{cms.text('text2')}</p>
+          <h1 class="h-display mt-5"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <em {...cms.field('text4', 'text')}>{cms.text('text4')}</em>.</h1>
+          <p {...cms.field('text5', 'text', { class: "lede mt-6" })}>{cms.text('text5')}</p>
+          <p {...cms.field('text6', 'text', { class: "text-soft mt-4 prose-width" })}>{cms.text('text6')}</p>
+          <div class="stat-row">
+            <div class="stat"><b {...cms.field('text7', 'text')}>{cms.text('text7')}</b><span {...cms.field('text8', 'text')}>{cms.text('text8')}</span></div>
+            <div class="stat"><b {...cms.field('text9', 'text')}>{cms.text('text9')}</b><span {...cms.field('text10', 'text')}>{cms.text('text10')}</span></div>
+            <div class="stat"><b {...cms.field('text11', 'text')}>{cms.text('text11')}</b><span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></div>
+          </div>
+        </div>
+        <div class="story-media justify-self-center">
+          <img fetchpriority="high" onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image1', 'image')} />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="atelier-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p {...cms.field('text13', 'text', { class: "eyebrow" })}>{cms.text('text13')}</p>
+          <h2 class="h-section mt-4" id="atelier-title"><span {...cms.field('text14', 'text')}>{cms.text('text14')}</span> <em {...cms.field('text15', 'text')}>{cms.text('text15')}</em>.</h2>
+        </div>
+        <p {...cms.field('text16', 'text', { class: "lede" })}>{cms.text('text16')}</p>
+      </div>
+      <div class="atelier" data-reveal>
+        <figure><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image2', 'image')} /><figcaption {...cms.field('text17', 'text')}>{cms.text('text17')}</figcaption></figure>
+        <figure><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image3', 'image')} /><figcaption {...cms.field('text18', 'text')}>{cms.text('text18')}</figcaption></figure>
+        <figure><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image4', 'image')} /><figcaption {...cms.field('text19', 'text')}>{cms.text('text19')}</figcaption></figure>
+        <figure><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image5', 'image')} /><figcaption {...cms.field('text20', 'text')}>{cms.text('text20')}</figcaption></figure>
+        <figure><img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image6', 'image')} /><figcaption {...cms.field('text21', 'text')}>{cms.text('text21')}</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="tailors" aria-labelledby="tailors-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p {...cms.field('text22', 'text', { class: "eyebrow" })}>{cms.text('text22')}</p>
+          <h2 class="h-section mt-4" id="tailors-title"><span {...cms.field('text23', 'text')}>{cms.text('text23')}</span> <em {...cms.field('text24', 'text')}>{cms.text('text24')}</em>.</h2>
+        </div>
+        <p {...cms.field('text25', 'text', { class: "lede" })}>{cms.text('text25')}</p>
+      </div>
+      <div class="tailor-grid" data-tailors></div>
+    </div>
+  </section>
+
+  <section class="section" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p {...cms.field('text26', 'text', { class: "eyebrow" })}>{cms.text('text26')}</p>
+          <h2 class="h-section mt-4" id="process-title"><span {...cms.field('text27', 'text')}>{cms.text('text27')}</span> <em {...cms.field('text28', 'text')}>{cms.text('text28')}</em>.</h2>
+        </div>
+        <p {...cms.field('text29', 'text', { class: "lede" })}>{cms.text('text29')}</p>
+      </div>
+      <ol class="timeline" data-process></ol>
+
+      <div class="grid gap-10 lg:grid-cols-2 mt-20">
+        <div>
+          <p {...cms.field('text30', 'text', { class: "eyebrow" })}>{cms.text('text30')}</p>
+          <h3 {...cms.field('text31', 'text', { class: "h-card mt-4" })}>{cms.text('text31')}</h3>
+          <div class="checks mt-6">
+            <div class="check-card"><i data-lucide="check-circle-2" class="h-5 w-5" aria-hidden="true"></i><p {...cms.field('text32', 'text')}>{cms.text('text32')}</p></div>
+            <div class="check-card"><i data-lucide="check-circle-2" class="h-5 w-5" aria-hidden="true"></i><p {...cms.field('text33', 'text')}>{cms.text('text33')}</p></div>
+            <div class="check-card"><i data-lucide="check-circle-2" class="h-5 w-5" aria-hidden="true"></i><p {...cms.field('text34', 'text')}>{cms.text('text34')}</p></div>
+            <div class="check-card"><i data-lucide="check-circle-2" class="h-5 w-5" aria-hidden="true"></i><p {...cms.field('text35', 'text')}>{cms.text('text35')}</p></div>
+            <div class="check-card"><i data-lucide="check-circle-2" class="h-5 w-5" aria-hidden="true"></i><p {...cms.field('text36', 'text')}>{cms.text('text36')}</p></div>
+            <div class="check-card"><i data-lucide="check-circle-2" class="h-5 w-5" aria-hidden="true"></i><p {...cms.field('text37', 'text')}>{cms.text('text37')}</p></div>
+          </div>
+        </div>
+        <div class="grid gap-6 content-start">
+          <div class="photo-strip">
+            <span class="ico"><i data-lucide="camera" class="h-5 w-5" aria-hidden="true"></i></span>
+            <p><strong {...cms.field('text38', 'text')}>{cms.text('text38')}</strong> <span {...cms.field('text39', 'text')}>{cms.text('text39')}</span></p>
+          </div>
+          <div class="panel" id="careers">
+            <p {...cms.field('text40', 'text', { class: "eyebrow eyebrow-plain" })}>{cms.text('text40')}</p>
+            <h3 {...cms.field('text41', 'text', { class: "h-card mt-3" })}>{cms.text('text41')}</h3>
+            <p {...cms.field('text42', 'text', { class: "text-soft mt-3" })}>{cms.text('text42')}</p>
+            <a data-wa="Assalamu alaikum, I would like to ask about the apprenticeship." {...cms.field('link2', 'link', { class: "link-stitch" })}><span data-cms-text>{cms.text('link2.text')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight !pt-0" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="visit-card">
+        <div>
+          <p {...cms.field('text43', 'text', { class: "eyebrow eyebrow-light" })}>{cms.text('text43')}</p>
+          <h2 class="h-section mt-4" id="visit-title"><span {...cms.field('text44', 'text')}>{cms.text('text44')}</span> <em {...cms.field('text45', 'text')}>{cms.text('text45')}</em>.</h2>
+          <p {...cms.field('text46', 'text', { class: "mt-4 text-[rgba(243,234,226,.8)] max-w-[50ch]" })}>{cms.text('text46')}</p>
+          <div class="hero-ctas">
+            <a data-wa {...cms.field('link3', 'link', { class: "btn btn-primary" })}><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link3.text')}</span></a>
+            <a data-map-link {...cms.field('link4', 'link', { class: "btn btn-outline-light" })}><i data-lucide="navigation" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link4.text')}</span></a>
+          </div>
+        </div>
+        <dl>
+          <div><dt {...cms.field('text47', 'text')}>{cms.text('text47')}</dt><dd data-cfg="studio.address">House 27, Road 8, Dhanmondi, Dhaka 1205</dd></div>
+          <div><dt {...cms.field('text48', 'text')}>{cms.text('text48')}</dt><dd><span data-cfg="studio.hours">Sat–Thu 10:00–20:00</span><br /><span data-cfg="studio.friday">Friday closed</span></dd></div>
+          <div><dt {...cms.field('text49', 'text')}>{cms.text('text49')}</dt><dd data-cfg="studio.phone">01712-000001</dd></div>
+          <div><dt {...cms.field('text50', 'text')}>{cms.text('text50')}</dt><dd data-cfg="studio.email">hello@suisuto-atelier.example</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/measure.js"></script>
+<script is:inline src="/assets/js/app.js"></script>
+
+</BaseLayout>

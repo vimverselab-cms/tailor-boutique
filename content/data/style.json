@@ -1,0 +1,36 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Styles",
+    "href": "/styles",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "You may also like",
+  "text2": "Related",
+  "text3": "styles",
+  "link3": {
+    "text": "All styles",
+    "href": "/styles",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/fallback.svg",
+    "alt": "",
+    "title": null,
+    "width": 900,
+    "height": 1125,
+    "loading": "lazy"
+  },
+  "text4": "estimate · stitching from",
+  "text5": "Start an order"
+}

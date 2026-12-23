@@ -1,0 +1,90 @@
+---
+// Migrated from fabric.html. Texts, links and images live in content/data/fabric.json.
+import data from '../../content/data/fabric.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/fabric.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"fabric"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='tb.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#12100F':'#FAF6F0');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="section-head !mb-0 mt-6">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "eyebrow" })}>{cms.text('text2')}</p>
+          <h1 class="h-display mt-5"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <em {...cms.field('text4', 'text')}>{cms.text('text4')}</em>.</h1>
+        </div>
+        <p {...cms.field('text5', 'text', { class: "lede" })}>{cms.text('text5')}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="wrap grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px] lg:items-start">
+      <div class="min-w-0">
+        <form class="toolbar toolbar-fabric" role="search" aria-label="Filter fabrics" data-fabric-toolbar></form>
+        <div class="result-bar">
+          <div class="flex flex-wrap items-center gap-3"><p class="result-count" aria-live="polite" data-fabric-count></p><div class="active-chips" data-fabric-chips></div></div>
+          <div class="flex items-center gap-2" data-fabric-sort></div>
+        </div>
+        <div class="fabric-grid" data-fabric-grid></div>
+        <div class="more-row" data-fabric-more-row hidden><button type="button" class="btn btn-ghost" data-fabric-more>Show more fabrics</button></div>
+      </div>
+      <aside class="grid gap-5 lg:sticky lg:top-[88px]" aria-label="Your order">
+        <div data-mini-rail></div>
+        <div class="panel">
+          <p {...cms.field('text6', 'text', { class: "eyebrow eyebrow-plain" })}>{cms.text('text6')}</p>
+          <p {...cms.field('text7', 'text', { class: "text-sm text-soft mt-3" })}>{cms.text('text7')}</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section-tight !pt-0" id="help">
+    <div class="wrap">
+      <div class="help-block">
+        <span class="swatch-stack" aria-hidden="true"><span class="swatch swatch-georgette" data-hex="#9B3B4E"></span><span class="swatch swatch-silk" data-hex="#1F6F6B"></span><span class="swatch swatch-jamdani" data-hex="#D98A2B"></span></span>
+        <div>
+          <h2 {...cms.field('text8', 'text', { class: "h-card" })}>{cms.text('text8')}</h2>
+          <p {...cms.field('text9', 'text')}>{cms.text('text9')}</p>
+        </div>
+        <a data-wa="Assalamu alaikum, I am not sure which fabric to choose. The occasion is: " {...cms.field('link2', 'link', { class: "btn btn-primary" })}><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link2.text')}</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="overlay" id="fabric-drawer" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="fd-title">
+  <div class="scrim" data-close="fabric-drawer"></div>
+  <div class="drawer">
+    <div class="drawer-head">
+      <p class="eyebrow eyebrow-plain" id="fd-title">Fabric</p>
+      <button type="button" class="icon-btn" data-close="fabric-drawer" data-autofocus aria-label="Close fabric details"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+    </div>
+    <div class="drawer-body" data-fabric-detail></div>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/measure.js"></script>
+<script is:inline src="/assets/js/fabric.js"></script>
+
+</BaseLayout>

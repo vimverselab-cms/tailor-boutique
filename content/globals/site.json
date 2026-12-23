@@ -1,0 +1,16 @@
+{
+  "name": "Sui & Suto Atelier",
+  "tagline": "Measured once. Remembered forever.",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Sui & Suto Atelier",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "hello@suisuto-atelier.example",
+  "phone": "01712-000001",
+  "address": "House 27, Road 8, Dhanmondi, Dhaka 1205",
+  "social": []
+}

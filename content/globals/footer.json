@@ -1,0 +1,67 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Fabrics",
+          "href": "/fabric",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Measurements",
+          "href": "/measure",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Order",
+          "href": "/order",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Policy",
+          "href": "/policy",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Studio",
+          "href": "/studio",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Style",
+          "href": "/style",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Styles",
+          "href": "/styles",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© Sui & Suto Atelier"
+}
